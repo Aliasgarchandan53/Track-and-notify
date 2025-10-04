@@ -1,0 +1,19 @@
+{
+  "name": "emergency-alert",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/core": "^5.7.8",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.2",
+    "@types/react": "^19.2.0"
+  }
+}

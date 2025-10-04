@@ -1,0 +1,59 @@
+
+# Node dependencies
+node_modules/
+plugins/*/node_modules/
+
+# Build output
+dist/
+build/
+plugins/*/dist/
+
+# Capacitor/Android/iOS
+# android/
+# ios/
+.capacitor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript
+tsconfig.tsbuildinfo
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Environment
+.env*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Gradle
+android/.gradle/
+android/app/build/
+android/app/.gradle/
+android/app/.idea/
+android/app/local.properties
+
+# Plugin build artifacts
+plugins/*/build/
+
+# Audio files (uncomment if you don't want to commit)
+# public/siren.mp3
+# android/app/src/main/res/raw/siren.mp3
+
+#credentials
+android/app/google-services.json
