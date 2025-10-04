@@ -25,7 +25,7 @@
 
         <activity
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode"
-            android:name=".MainActivity"
+            android:name="com.example.app.MainActivity"
             android:label="@string/title_activity_main"
             android:theme="@style/AppTheme.NoActionBarLaunch"
             android:launchMode="singleTask"
@@ -41,25 +41,24 @@
 
         <!-- Emergency Foreground Service -->
         <service
-            android:name=".EmergencyService"
+            android:name="com.example.app.EmergencyService"
             android:enabled="true"
             android:exported="false"
-            android:foregroundServiceType="mediaPlayback"
-            android:permission="android.permission.FOREGROUND_SERVICE" />
+            android:foregroundServiceType="mediaPlayback" />
 
-        <!-- Receiver for handling push notifications -->
+        <!-- Receiver for handling emergency actions -->
         <receiver
-            android:name=".EmergencyReceiver"
+            android:name="com.example.app.EmergencyReceiver"
             android:enabled="true"
             android:exported="true">
             <intent-filter>
-                <action android:name="com.emergency.alert.EMERGENCY_ACTION" />
+                <action android:name="com.example.app.EMERGENCY_ACTION" />
             </intent-filter>
         </receiver>
 
-        <!-- Firebase Messaging Service (add your custom service if needed) -->
+        <!-- Custom Firebase Messaging Service -->
         <service
-            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:name="com.example.app.MyFirebaseMessagingService"
             android:exported="false">
             <intent-filter>
                 <action android:name="com.google.firebase.MESSAGING_EVENT" />

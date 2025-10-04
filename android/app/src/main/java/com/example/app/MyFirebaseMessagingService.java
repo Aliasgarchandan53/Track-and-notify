@@ -1,4 +1,4 @@
-package com.emergency.alert;
+package com.example.app;
 
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
